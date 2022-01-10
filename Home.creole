@@ -4,7 +4,7 @@ Staff Incharge : Prof. Niranjan Pattar
 
  | Sr.no | Name | Branch | Address | Hobbies | Photo |
  | 01. | Prajwal Chinchani | Civil | Kavalpete oni saundatti | playing chess |[[https://github.com/F1-KLE-EXPLORATION/kle-f1/blob/main/IMG-20220109-WA0004.jpg|]] 
- | 02. | Mahadevi Patil | Chemical | Talap Dabal Dharbandora Goa | reading books and singing |
+ | 02. | Mahadevi Patil | Chemical | Talap Dabal Dharbandora Goa | reading books and singing |[[https://github.com/F1-KLE-EXPLORATION/kle-f1/blob/main/IMG-20220109-WA0003.jpg|]]
                 |
  | 03. | Abhishek .A. Rathod | Civil | Makhanapur L.Tno. 2tq/dist Bijapur | playing cricket |
  | 04. | Kiran Haibatti | Mechanical | SRSL Factory Munoli savadatti | drawing and playing guitar |
