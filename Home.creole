@@ -2,10 +2,10 @@ Welcome to the KLE-F1- ENGINEERING EPLORATION LAB
 
 Staff Incharge : Prof. Niranjan Pattar 
 
- | Sr.no | Name | Branch | Address | Hobbies | Interested | Photo |
- | 01. | Prajwal Chinchani | Civil | Kavalpete oni saundatti | playing chess | Become a celebrity pests breeder |                |
- | 02. | Mahadevi Patil | Chemical | Talap Dabal Dharbandora Goa | reading books and singing | art and design |                  |
-                 |
- | 03. | Abhishek .A. Rathod | Civil | Makhanapur L.Tno. 2tq/dist Bijapur | playing cricket | car and bike stunting |            |
- | 04. | Kiran Haibatti | Mechanical | SRSL Factory Munoli savadatti | drawing and playing guitar | playing batminton and bike riding |            |
- | 05. | Veeresh Halihal | Civil | Narasalagi dist/ vijaypur | cricket | car driving |              |
+ | Sr.no | Name | Branch | Address | Hobbies | Photo |
+ | 01. | Prajwal Chinchani | Civil | Kavalpete oni saundatti | playing chess |[[https://github.com/F1-KLE-EXPLORATION/kle-f1/blob/main/IMG-20220109-WA0004.jpg|]] 
+ | 02. | Mahadevi Patil | Chemical | Talap Dabal Dharbandora Goa | reading books and singing |
+                |
+ | 03. | Abhishek .A. Rathod | Civil | Makhanapur L.Tno. 2tq/dist Bijapur | playing cricket |
+ | 04. | Kiran Haibatti | Mechanical | SRSL Factory Munoli savadatti | drawing and playing guitar |
+ | 05. | Veeresh Halihal | Civil | Narasalagi dist/ vijaypur | cricket |
