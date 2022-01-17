@@ -44,3 +44,12 @@
  | 2. | cost of the machine within Rs 4000 |
  | 3. | machine should be less then 4kg weight |
  | 4. | machine should work for atleast 6 hours |
+
+
+  ### 1.5)Establish Functions 
+
+ 
+ | 1. | Ditect the right colour of the chocolate |
+ |----|------------------------------------------|
+ | 2. | Indicate that process is completed |
+ | 3. | sorting process should be correct based on the colour | 
