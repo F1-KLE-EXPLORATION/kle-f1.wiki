@@ -27,5 +27,20 @@
  | 1. | Cost of the machine | it should be done in minimum budget around 4000 |
  | 2. | Weight of machine | 4kg it should be easily transportable |
  | 3. | machine duration | the machine should work fine for atleast 8 to 9 hours |
- | 4. | material used | material used should be light weight |  
+ | 4. | material used | material used should be light weight |
  
+
+   ### 1.3)identifying client's objective 
+  
+ | 1. | The machine should be automatic |
+ |----|---------------------------------|  
+ | 2. | machine should be portable |
+
+
+   ### 1.4)Identifying Constraints 
+
+ | 1. | size 4-5ft |
+ |----|------------|
+ | 2. | cost of the machine within Rs 4000 |
+ | 3. | machine should be less then 4kg weight |
+ | 4. | machine should work for atleast 6 hours |
