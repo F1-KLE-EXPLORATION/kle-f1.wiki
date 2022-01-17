@@ -17,5 +17,15 @@
  |5. | What should be the weight of the machine | 4kg | Constraint |
  |6. | What should be the size of the machine | 4-5ft | Constraint |
  |7. | Would you like to have an indicator after sorting | yes | Function |
- |8. | What type of indicator you want,LED or music or buzzer or all three | buzzer | Function | 
+ |8. | What type of indicator you want, LED or music or buzzer or all three | buzzer | Function | 
+
+
+    ### 1.2)Basic survey and requirements
+
+ |Sl.no | Observation | Requirements |
+ |------|-------------|--------------|
+ | 1. | Cost of the machine | it should be done in minimum budget around 4000 |
+ | 2. | Weight of machine | 4kg it should be easily transportable |
+ | 3. | machine duration | the machine should work fine for atleast 8 to 9 hours |
+ | 4. | material used | material used should be light weight |  
  
