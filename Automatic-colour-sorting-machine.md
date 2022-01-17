@@ -20,7 +20,7 @@
  |8. | What type of indicator you want, LED or music or buzzer or all three | buzzer | Function | 
 
 
-    ### 1.2)Basic survey and requirements
+  ###  1.2)Basic survey and requirements
 
  |Sl.no | Observation | Requirements |
  |------|-------------|--------------|
